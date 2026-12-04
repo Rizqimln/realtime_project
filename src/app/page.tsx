@@ -1,12 +1,11 @@
-import Image from "next/image";
-import { Button } from "@/components/ui/button";
+import { HeroSection } from "@/components/hero-section";
+import { ProductSection } from "@/components/product-section";
 
 export default function Home() {
   return (
-    <div>
-      <Button>klik</Button>
-    </div>
-    
+    <>
+      <HeroSection />
+      <ProductSection />
+    </>
   );
 }
- 
